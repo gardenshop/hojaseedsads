@@ -1,0 +1,26 @@
+node_modules/
+.remotion/
+.remotion-cache/
+.agents/
+.claude/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Generated local renders
+renders/preview/*.mp4
+renders/final/*.mp4
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
