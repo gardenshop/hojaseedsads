@@ -5,7 +5,7 @@ Local Remotion workspace for future vertical Hoja Seeds videos. This repository 
 ## Defaults
 
 - Brand: Hoja Seeds
-- Website: [www.hojaseeds.com](http://www.hojaseeds.com)
+- Website: [www.hojaseeds.pk](https://www.hojaseeds.pk)
 - Output: 1080 x 1920, 9:16, 30 FPS, MP4
 - Platforms: Meta Reels, Instagram Reels, TikTok
 

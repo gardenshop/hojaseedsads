@@ -47,4 +47,4 @@ The test video is written to `renders/preview/remotion-test.mp4`.
 
 ## Status
 
-The project is initialized for future 1080 x 1920, 30 FPS MP4 videos for Meta Reels, Instagram Reels, and TikTok. Remotion Studio, TypeScript checks, composition discovery, and a local test render have passed. The official Remotion Agent Skills are installed. Only a blank Remotion validation composition exists; no Hoja Seeds advertisement has been created.
+The project is initialized for future 1080 x 1920, 30 FPS MP4 videos for Meta Reels, Instagram Reels, and TikTok. Phase 2 is active. Remotion Studio, TypeScript checks, composition discovery, and a local test render have passed. The official Remotion Agent Skills are installed.

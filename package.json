@@ -5,6 +5,7 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "render:test": "remotion render src/index.ts TestComposition renders/preview/remotion-test.mp4",
+    "render:first-ad": "remotion render src/index.ts HojaFirstAd renders/preview/hoja-first-ad-v01.mp4",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
