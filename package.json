@@ -6,6 +6,10 @@
     "studio": "remotion studio src/index.ts",
     "render:test": "remotion render src/index.ts TestComposition renders/preview/remotion-test.mp4",
     "render:first-ad": "remotion render src/index.ts HojaFirstAd renders/preview/hoja-first-ad-v01.mp4",
+    "render:winter-ad:vertical": "remotion render src/index.ts HojaWinterAdV02-Vertical renders/preview/hoja-winter-ad-v02-9x16.mp4 --codec=h264 --concurrency=1",
+    "render:winter-ad:portrait": "remotion render src/index.ts HojaWinterAdV02-Portrait renders/preview/hoja-winter-ad-v02-4x5.mp4 --codec=h264 --concurrency=1",
+    "render:winter-ad:square": "remotion render src/index.ts HojaWinterAdV02-Square renders/preview/hoja-winter-ad-v02-1x1.mp4 --codec=h264 --concurrency=1",
+    "render:transformation-90": "remotion render src/index.ts HojaWinterTransformation90 renders/preview/hoja-winter-transformation-v01-90s-9x16.mp4 --codec=h264 --concurrency=1",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

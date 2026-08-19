@@ -8,9 +8,49 @@ node_modules/
 .env
 .env.*
 
-# Generated local renders
-renders/preview/*.mp4
-renders/final/*.mp4
+# All media stays local and outside Git
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+*.gif
+*.svg
+*.mp4
+*.mov
+*.webm
+*.avi
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.aac
+
+# Current and future media locations
+public/**
+reference/**
+renders/**
+assets/**
+media/**
+stock/**
+audio/**
+**/assets/**
+**/media/**
+**/stock/**
+**/audio/**
+
+# Preserve required directory placeholders
+!public/**/.gitkeep
+!reference/**/.gitkeep
+!renders/**/.gitkeep
+!assets/**/.gitkeep
+!media/**/.gitkeep
+!stock/**/.gitkeep
+!audio/**/.gitkeep
+!**/assets/**/.gitkeep
+!**/media/**/.gitkeep
+!**/stock/**/.gitkeep
+!**/audio/**/.gitkeep
 
 # Temporary files
 *.tmp
