@@ -29,3 +29,11 @@
 - Phase 2 is authorized for website asset inspection, downloading genuine public website assets, Remotion composition development, local preview and final rendering, Git commits, and Git pushes to the approved repository.
 - Meta, TikTok, Instagram, and YouTube publishing, social API setup, databases, cloud deployment, and unnecessary backend systems remain prohibited.
 - Do not generate AI images or AI product packets. Prefer genuine website assets.
+
+## Phase 3 — AI Video Generation (Authorized)
+
+- Phase 3 is authorized for AI-generated video clips using Replicate, model `wan-video/wan-2.2-5b-fast`, strictly for non-product garden/plant/scenery shots (e.g. establishing garden shots, foliage, soil, seasonal scenery).
+- The rule against regenerating or visually altering authentic Hoja Seeds product packaging with AI still applies without exception — real product photography must be used for packaging/product shots.
+- AI-generated clips must still be composited, captioned, and finished in Remotion so the final ad reads as natural as possible; do not present raw AI clips as finished ads.
+- API tokens (`REPLICATE_API_TOKEN`) must be stored only in environment variables / GitHub Actions secrets, never committed to the repository.
+- This phase covers workspace setup, scripts, and limited validation generation only — it does not authorize building or publishing final ads.

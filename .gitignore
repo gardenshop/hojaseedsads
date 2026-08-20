@@ -30,6 +30,8 @@ node_modules/
 public/**
 reference/**
 renders/**
+generated/**
+input/tmp/**
 assets/**
 media/**
 stock/**
@@ -43,6 +45,8 @@ audio/**
 !public/**/.gitkeep
 !reference/**/.gitkeep
 !renders/**/.gitkeep
+!generated/**/.gitkeep
+!input/**/.gitkeep
 !assets/**/.gitkeep
 !media/**/.gitkeep
 !stock/**/.gitkeep

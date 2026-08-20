@@ -18,3 +18,11 @@ npm run typecheck
 ```
 
 See `docs/SETUP.md` for environment versions, folder purposes, and setup details.
+
+## AI video generation (Phase 3)
+
+Raw garden/plant video clips can be generated via Replicate
+(`wan-video/wan-2.2-5b-fast`) and later composited in Remotion. See
+`docs/REPLICATE_SETUP.md` for environment setup, script usage, and safety
+rules. Scope and limits are defined in `RULES.md` → "Phase 3 — AI Video
+Generation (Authorized)".

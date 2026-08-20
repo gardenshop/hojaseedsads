@@ -1,0 +1,71 @@
+{
+  "$schema": "Shot manifest for scripts/generate-all-shots.mjs — Replicate wan-video/wan-2.2-5b-fast",
+  "notes": [
+    "sourceImage paths are relative to the project root and must point to a genuine reference photo (not fabricated) per RULES.md Phase 3.",
+    "outputFilename files are written to generated/raw-clips/.",
+    "aspectRatio should stay 9:16 for raw generation; Remotion derives 4:5 and 1:1 from the 9:16 master later.",
+    "These are placeholder entries — sourceImage files do not exist yet and prompts are drafts. Fill in real reference stills before running generate-all-shots.mjs."
+  ],
+  "shots": [
+    {
+      "id": "shot-01-establishing-garden",
+      "title": "Establishing garden",
+      "sourceImage": "reference/establishing-garden.jpg",
+      "prompt": "Slow, gentle camera push over a lush winter kitchen garden at golden hour, natural light, real photography look, no text overlays",
+      "aspectRatio": "9:16",
+      "outputFilename": "establishing-garden.mp4",
+      "durationHint": "3-4s",
+      "category": "establishing"
+    },
+    {
+      "id": "shot-02-leafy-greens-herbs",
+      "title": "Leafy greens and herbs",
+      "sourceImage": "reference/leafy-greens-herbs.jpg",
+      "prompt": "Close, gentle motion over rows of fresh leafy greens and herbs swaying slightly in a breeze, soft natural daylight, shallow depth of field",
+      "aspectRatio": "9:16",
+      "outputFilename": "leafy-greens-herbs.mp4",
+      "durationHint": "3-4s",
+      "category": "leafy-greens-herbs"
+    },
+    {
+      "id": "shot-03-root-crops-brassicas",
+      "title": "Root crops and brassicas",
+      "sourceImage": "reference/root-crops-brassicas.jpg",
+      "prompt": "Slow reveal of freshly harvested root vegetables and brassica heads on rich dark soil, overcast natural light, documentary-style realism",
+      "aspectRatio": "9:16",
+      "outputFilename": "root-crops-brassicas.mp4",
+      "durationHint": "3-4s",
+      "category": "root-crops-brassicas"
+    },
+    {
+      "id": "shot-04-fruiting-plants-peas",
+      "title": "Fruiting plants and peas",
+      "sourceImage": "reference/fruiting-plants-peas.jpg",
+      "prompt": "Gentle handheld-style drift across pea pods and fruiting vegetable plants on the vine, warm natural light, subtle wind movement",
+      "aspectRatio": "9:16",
+      "outputFilename": "fruiting-plants-peas.mp4",
+      "durationHint": "3-4s",
+      "category": "fruiting-plants-peas"
+    },
+    {
+      "id": "shot-05-winter-flowers",
+      "title": "Winter flowers",
+      "sourceImage": "reference/winter-flowers.jpg",
+      "prompt": "Soft focus pull across blooming winter flowers in a garden bed, petals gently moving in a breeze, natural soft daylight",
+      "aspectRatio": "9:16",
+      "outputFilename": "winter-flowers.mp4",
+      "durationHint": "3-4s",
+      "category": "winter-flowers"
+    },
+    {
+      "id": "shot-06-final-mixed-garden",
+      "title": "Final mixed garden",
+      "sourceImage": "reference/final-mixed-garden.jpg",
+      "prompt": "Wide slow pull-back revealing a full mixed winter garden of vegetables and flowers together, natural late-afternoon light, calm and inviting",
+      "aspectRatio": "9:16",
+      "outputFilename": "final-mixed-garden.mp4",
+      "durationHint": "4-5s",
+      "category": "final-mixed-garden"
+    }
+  ]
+}
