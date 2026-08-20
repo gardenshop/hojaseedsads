@@ -4,17 +4,17 @@
     "sourceImage paths are relative to the project root and must point to a genuine reference photo (not fabricated) per RULES.md Phase 3.",
     "outputFilename files are written to generated/raw-clips/.",
     "aspectRatio should stay 9:16 for raw generation; Remotion derives 4:5 and 1:1 from the 9:16 master later.",
-    "These are placeholder entries — sourceImage files do not exist yet and prompts are drafts. Fill in real reference stills before running generate-all-shots.mjs."
+    "Shot 1 (shot-01-establishing-garden) has a real sourceImage and finished prompt, used for the Replicate validation test. Shots 2-6 remain placeholder entries — sourceImage files do not exist yet and prompts are drafts. Fill in real reference stills before running generate-all-shots.mjs on the rest."
   ],
   "shots": [
     {
       "id": "shot-01-establishing-garden",
-      "title": "Establishing garden",
-      "sourceImage": "reference/establishing-garden.jpg",
-      "prompt": "Slow, gentle camera push over a lush winter kitchen garden at golden hour, natural light, real photography look, no text overlays",
+      "title": "Rooftop Winter Garden",
+      "sourceImage": "input/source-images/shot-01-rooftop-garden.png",
+      "prompt": "Animate this exact rooftop winter kitchen garden image naturally. Preserve the exact garden layout, pots, plants, colors, vegetables, flowers, brick walls, trellis, soil, and composition. The garden should remain visually stable and realistic. Plants must remain rooted and mostly static. Only show very gentle natural movement: soft breeze moving some leaves slightly, flowers moving softly, pea vines moving slightly on the trellis, very subtle movement in pepper leaves, realistic natural sunlight variation, slow professional camera push forward. Keep the plants healthy, mature, compact, and believable. Clearly preserve: green lettuce, purple lettuce, coriander, spinach and leafy greens, colorful Swiss chard, radishes, peas, broccoli, cauliflower, purple cabbage, chilli plants, red yellow and green bell peppers, colorful winter flowers. The surroundings must remain normal and believable. The plant motion must be subtle. The plants should NOT wave continuously. The garden should look like real camera footage of mostly stationary plants in a light natural breeze. Photorealistic. Natural Pakistani rooftop garden. Natural winter daylight. Realistic shadows. Realistic soil. Realistic plant proportions. Premium social media advertisement quality. Do not add plants. Do not remove plants. Do not change species. Do not rearrange pots. Do not create plant growth. Do not create time-lapse. Do not increase vegetable size. Do not create floating fruit. Do not create artificial glossy leaves. Do not create strong wind. Do not morph plants. Do not distort flowers. Do not move the brick walls or rooftop structures. Do not create dramatic camera movement. No obvious AI appearance.",
       "aspectRatio": "9:16",
-      "outputFilename": "establishing-garden.mp4",
-      "durationHint": "3-4s",
+      "outputFilename": "shot-01-rooftop-garden-v01.mp4",
+      "durationHint": "4-5s",
       "category": "establishing"
     },
     {
