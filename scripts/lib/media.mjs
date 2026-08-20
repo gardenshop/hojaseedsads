@@ -69,8 +69,7 @@ export async function extractFrame(filePath, atSeconds, destPath) {
   return destPath;
 }
 
-export async function extractReviewFrames(filePath, durationSec, destDir) {
-  const fractions = [0.2, 0.5, 0.8];
+export async function extractReviewFrames(filePath, durationSec, destDir, fractions = [0.2, 0.5, 0.8]) {
   const results = [];
   for (const fraction of fractions) {
     const atSeconds = Math.max(0, Math.min(durationSec - 0.05, durationSec * fraction));

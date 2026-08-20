@@ -26,11 +26,11 @@ export function getToken() {
 }
 
 /**
- * Create a prediction using the model's latest version
+ * Create a prediction against ANY model's latest version
  * (no version id required — Replicate resolves "latest" for us).
  */
-export async function createPrediction(input, {token = getToken()} = {}) {
-  const res = await fetch(`${API_BASE}/models/${MODEL_OWNER}/${MODEL_NAME}/predictions`, {
+export async function createPredictionForModel(owner, name, input, {token = getToken()} = {}) {
+  const res = await fetch(`${API_BASE}/models/${owner}/${name}/predictions`, {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${token}`,
@@ -46,6 +46,11 @@ export async function createPrediction(input, {token = getToken()} = {}) {
   }
 
   return res.json();
+}
+
+/** Convenience wrapper for the default model (wan-2.2-5b-fast) used elsewhere in this repo. */
+export async function createPrediction(input, opts = {}) {
+  return createPredictionForModel(MODEL_OWNER, MODEL_NAME, input, opts);
 }
 
 /**

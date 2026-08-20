@@ -37,3 +37,4 @@
 - AI-generated clips must still be composited, captioned, and finished in Remotion so the final ad reads as natural as possible; do not present raw AI clips as finished ads.
 - API tokens (`REPLICATE_API_TOKEN`) must be stored only in environment variables / GitHub Actions secrets, never committed to the repository.
 - This phase covers workspace setup, scripts, and limited validation generation only — it does not authorize building or publishing final ads.
+- A one-time model comparison test is authorized against `minimax/hailuo-02-fast` (image-to-video, fixed-price ≤ $0.15/video) alongside `wan-video/wan-2.2-5b-fast`, strictly to evaluate motion quality on the same non-product garden reference image — exactly two paid generations, no retries, no other vendors generated without a separate explicit authorization.
